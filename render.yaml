@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: higher-or-lower-showdown
+    runtime: node
+    plan: free
+    buildCommand: "true"
+    startCommand: node server.js
+    envVars:
+      - key: HOST_PASSWORD
+        sync: false

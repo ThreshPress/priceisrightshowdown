@@ -1,0 +1,517 @@
+[
+ {
+  "title": "Grocery Aisle",
+  "blurb": "Everyday food and fuel. Which one rings up higher?",
+  "emoji": "🥛",
+  "pairs": [
+   [
+    {
+     "emoji": "🥛",
+     "name": "Gallon of Milk",
+     "detail": "whole milk",
+     "price": 4.1,
+     "source": "BLS U.S. city average, Oct 2026"
+    },
+    {
+     "emoji": "⛽",
+     "name": "1 Gallon of Gas",
+     "detail": "regular, North Dakota average",
+     "price": 3.23,
+     "source": "AAA North Dakota average, Dec 4, 2026"
+    }
+   ],
+   [
+    {
+     "emoji": "🍞",
+     "name": "1 lb White Bread",
+     "detail": "sandwich bread",
+     "price": 1.86,
+     "source": "BLS U.S. average, Oct 2026 (via basketreport.com)"
+    },
+    {
+     "emoji": "🥚",
+     "name": "Dozen Eggs",
+     "detail": "grade A large",
+     "price": 2.32,
+     "source": "BLS U.S. city average, Oct 2026"
+    }
+   ],
+   [
+    {
+     "emoji": "🍟",
+     "name": "Bag of Potato Chips",
+     "detail": "16 oz",
+     "price": 6.03,
+     "source": "BLS Midwest average, Oct 2026"
+    },
+    {
+     "emoji": "🥩",
+     "name": "1 lb Ground Beef",
+     "detail": "100% beef",
+     "price": 6.69,
+     "source": "BLS Midwest average, Oct 2026"
+    }
+   ],
+   [
+    {
+     "emoji": "🥚",
+     "name": "Dozen Eggs",
+     "detail": "grade A large",
+     "price": 2.32,
+     "source": "BLS U.S. city average, Oct 2026"
+    },
+    {
+     "emoji": "🍌",
+     "name": "3 lb Bananas",
+     "detail": "3 × $0.66",
+     "price": 1.98,
+     "source": "BLS U.S. average, Oct 2026 (via basketreport.com)"
+    }
+   ],
+   [
+    {
+     "emoji": "🥓",
+     "name": "1 lb Bacon",
+     "detail": "sliced",
+     "price": 6.69,
+     "source": "BLS U.S. average, Oct 2026 (via basketreport.com)"
+    },
+    {
+     "emoji": "☕",
+     "name": "1 lb Coffee",
+     "detail": "ground roast",
+     "price": 9.25,
+     "source": "BLS U.S. average, Oct 2026 (via basketreport.com)"
+    }
+   ],
+   [
+    {
+     "emoji": "🧀",
+     "name": "1 lb American Cheese",
+     "detail": "processed",
+     "price": 4.71,
+     "source": "BLS U.S. average, Oct 2026 (via basketreport.com)"
+    },
+    {
+     "emoji": "🍗",
+     "name": "1 lb Chicken Breast",
+     "detail": "boneless",
+     "price": 4.1,
+     "source": "BLS U.S. average, Oct 2026 (via basketreport.com)"
+    }
+   ],
+   [
+    {
+     "emoji": "🍗",
+     "name": "5 lb Whole Chicken",
+     "detail": "5 × $2.03",
+     "price": 10.15,
+     "source": "BLS U.S. average, Oct 2026 (via basketreport.com)"
+    },
+    {
+     "emoji": "☕",
+     "name": "1 lb Coffee",
+     "detail": "ground roast",
+     "price": 9.25,
+     "source": "BLS U.S. average, Oct 2026 (via basketreport.com)"
+    }
+   ]
+  ]
+ },
+ {
+  "title": "Fun Money",
+  "blurb": "Streaming, music, and weekend spending.",
+  "emoji": "📺",
+  "pairs": [
+   [
+    {
+     "emoji": "📺",
+     "name": "1 Month of Netflix",
+     "detail": "Standard, no ads",
+     "price": 19.99,
+     "source": "U.S. list price, Nov 2026"
+    },
+    {
+     "emoji": "🥩",
+     "name": "3 lb Ground Beef",
+     "detail": "3 × $6.69",
+     "price": 20.07,
+     "source": "BLS Midwest average, Oct 2026"
+    }
+   ],
+   [
+    {
+     "emoji": "📺",
+     "name": "8 Months of Netflix",
+     "detail": "8 × $19.99",
+     "price": 159.92,
+     "source": "U.S. list price, Nov 2026"
+    },
+    {
+     "emoji": "🎵",
+     "name": "1 Year of Spotify",
+     "detail": "12 × $12.99",
+     "price": 155.88,
+     "source": "U.S. list price, Nov 2026"
+    }
+   ],
+   [
+    {
+     "emoji": "⛽",
+     "name": "Fill a 15-Gallon Tank",
+     "detail": "15 × $3.23",
+     "price": 48.45,
+     "source": "AAA North Dakota average, Dec 4, 2026"
+    },
+    {
+     "emoji": "🎣",
+     "name": "ND Fishing License",
+     "detail": "resident: $27 + $2 certificate",
+     "price": 29,
+     "source": "ND Game and Fish"
+    }
+   ],
+   [
+    {
+     "emoji": "📺",
+     "name": "1 Year of Netflix",
+     "detail": "12 × $19.99",
+     "price": 239.88,
+     "source": "U.S. list price, Nov 2026"
+    },
+    {
+     "emoji": "🎧",
+     "name": "AirPods Pro 3",
+     "detail": "new",
+     "price": 249,
+     "source": "Apple U.S. list price (not a sale price)"
+    }
+   ]
+  ]
+ },
+ {
+  "title": "Tech and Gaming",
+  "blurb": "Consoles, phones, and tablets.",
+  "emoji": "🎮",
+  "pairs": [
+   [
+    {
+     "emoji": "🎮",
+     "name": "Nintendo Switch 2",
+     "detail": "console only",
+     "price": 499.99,
+     "source": "U.S. list price, late 2026"
+    },
+    {
+     "emoji": "💻",
+     "name": "iPad",
+     "detail": "11-inch base model",
+     "price": 449,
+     "source": "Apple U.S. list price (not a sale price)"
+    }
+   ],
+   [
+    {
+     "emoji": "🎮",
+     "name": "Xbox Series S",
+     "detail": "512GB",
+     "price": 499.99,
+     "source": "U.S. list price, late 2026"
+    },
+    {
+     "emoji": "🎮",
+     "name": "PlayStation 5",
+     "detail": "with disc drive",
+     "price": 649.99,
+     "source": "U.S. list price, late 2026"
+    }
+   ],
+   [
+    {
+     "emoji": "🎮",
+     "name": "PS5 Pro",
+     "detail": "console only",
+     "price": 899.99,
+     "source": "U.S. list price, late 2026"
+    },
+    {
+     "emoji": "🎧",
+     "name": "Switch 2 + AirPods Pro 3",
+     "detail": "$499.99 + $249",
+     "price": 748.99,
+     "source": "U.S. list price, late 2026; Apple U.S. list price (not a sale price)"
+    }
+   ],
+   [
+    {
+     "emoji": "🎮",
+     "name": "PlayStation 5",
+     "detail": "with disc drive",
+     "price": 649.99,
+     "source": "U.S. list price, late 2026"
+    },
+    {
+     "emoji": "💻",
+     "name": "iPad + AirPods Pro 3",
+     "detail": "$449 + $249",
+     "price": 698,
+     "source": "Apple U.S. list price (not a sale price)"
+    }
+   ],
+   [
+    {
+     "emoji": "🎮",
+     "name": "Xbox Series X + New Game",
+     "detail": "$799.99 + $79.99",
+     "price": 879.98,
+     "source": "U.S. list price, late 2026"
+    },
+    {
+     "emoji": "📱",
+     "name": "iPhone 18 Pro",
+     "detail": "256GB, new",
+     "price": 1199,
+     "source": "Apple U.S. starting price, Sept 2026 (MacRumors)"
+    }
+   ],
+   [
+    {
+     "emoji": "📱",
+     "name": "iPhone 18 Pro",
+     "detail": "256GB, new",
+     "price": 1199,
+     "source": "Apple U.S. starting price, Sept 2026 (MacRumors)"
+    },
+    {
+     "emoji": "🎮",
+     "name": "PS5 + Switch 2",
+     "detail": "$649.99 + $499.99",
+     "price": 1149.98,
+     "source": "U.S. list price, late 2026"
+    }
+   ],
+   [
+    {
+     "emoji": "🎮",
+     "name": "Xbox Series X",
+     "detail": "1TB with disc drive",
+     "price": 799.99,
+     "source": "U.S. list price, late 2026"
+    },
+    {
+     "emoji": "💿",
+     "name": "PS5 + 2 New Games",
+     "detail": "$649.99 + 2 × $79.99",
+     "price": 809.97,
+     "source": "U.S. list price, late 2026"
+    }
+   ]
+  ]
+ },
+ {
+  "title": "On Your Own",
+  "blurb": "Rent, gas, college, and your first car.",
+  "emoji": "🏢",
+  "pairs": [
+   [
+    {
+     "emoji": "🏢",
+     "name": "1 Month of Rent",
+     "detail": "2-bedroom in Valley City",
+     "price": 788,
+     "source": "Average Valley City 2-bedroom rent, recent listing average (ApartmentFinder / Apartments.com), checked Dec 7, 2026"
+    },
+    {
+     "emoji": "💻",
+     "name": "iPad + Apple Watch SE 3",
+     "detail": "$449 + $249",
+     "price": 698,
+     "source": "Apple U.S. list price (not a sale price)"
+    }
+   ],
+   [
+    {
+     "emoji": "🎓",
+     "name": "1 Year at VCSU",
+     "detail": "tuition + fees, ND resident",
+     "price": 9495,
+     "source": "vcsu.edu 2026-27: $7,402 tuition + $2,093 university and technology fee, checked Dec 7, 2026"
+    },
+    {
+     "emoji": "📱",
+     "name": "8 New iPhones",
+     "detail": "8 × $1,199",
+     "price": 9592,
+     "source": "Apple U.S. starting price, Sept 2026 (MacRumors)"
+    }
+   ],
+   [
+    {
+     "emoji": "🏢",
+     "name": "3 Months of Rent",
+     "detail": "3 × $788",
+     "price": 2364,
+     "source": "Average Valley City 2-bedroom rent, recent listing average (ApartmentFinder / Apartments.com), checked Dec 7, 2026"
+    },
+    {
+     "emoji": "⛽",
+     "name": "1 Year of Gas",
+     "detail": "15 gal a week: 780 × $3.23",
+     "price": 2519.4,
+     "source": "AAA North Dakota average, Dec 4, 2026"
+    }
+   ],
+   [
+    {
+     "emoji": "🔑",
+     "name": "Average Used Car",
+     "detail": "U.S. average listing price",
+     "price": 27133,
+     "source": "Cox Automotive, Oct 2026"
+    },
+    {
+     "emoji": "🚗",
+     "name": "New Toyota Corolla",
+     "detail": "2027 LE sedan, base price",
+     "price": 24620,
+     "source": "Kelley Blue Book starting price incl. destination"
+    }
+   ],
+   [
+    {
+     "emoji": "🏢",
+     "name": "1 Year of Rent",
+     "detail": "12 × $788",
+     "price": 9456,
+     "source": "Average Valley City 2-bedroom rent, recent listing average (ApartmentFinder / Apartments.com), checked Dec 7, 2026"
+    },
+    {
+     "emoji": "🎓",
+     "name": "1 Year at VCSU",
+     "detail": "tuition + fees, ND resident",
+     "price": 9495,
+     "source": "vcsu.edu 2026-27: $7,402 tuition + $2,093 university and technology fee, checked Dec 7, 2026"
+    }
+   ]
+  ]
+ },
+ {
+  "title": "Big Ticket",
+  "blurb": "The biggest purchases of all. Think carefully!",
+  "emoji": "🏠",
+  "pairs": [
+   [
+    {
+     "emoji": "🎓",
+     "name": "4 Years at VCSU",
+     "detail": "4 × $9,495, same rate",
+     "price": 37980,
+     "source": "vcsu.edu 2026-27: $7,402 tuition + $2,093 university and technology fee, checked Dec 7, 2026"
+    },
+    {
+     "emoji": "🛻",
+     "name": "New Ford F-150",
+     "detail": "2027 XL Regular Cab, base price",
+     "price": 40585,
+     "source": "Kelley Blue Book starting price incl. destination"
+    }
+   ],
+   [
+    {
+     "emoji": "🏢",
+     "name": "5 Years of Rent",
+     "detail": "60 × $788",
+     "price": 47280,
+     "source": "Average Valley City 2-bedroom rent, recent listing average (ApartmentFinder / Apartments.com), checked Dec 7, 2026"
+    },
+    {
+     "emoji": "🛻",
+     "name": "New Ford F-150",
+     "detail": "2027 XL Regular Cab, base price",
+     "price": 40585,
+     "source": "Kelley Blue Book starting price incl. destination"
+    }
+   ],
+   [
+    {
+     "emoji": "🚗",
+     "name": "Average New Vehicle",
+     "detail": "what U.S. buyers paid",
+     "price": 51109,
+     "source": "Kelley Blue Book average transaction price, Oct 2026"
+    },
+    {
+     "emoji": "🛻",
+     "name": "New Ford F-150",
+     "detail": "2027 XL Regular Cab, base price",
+     "price": 40585,
+     "source": "Kelley Blue Book starting price incl. destination"
+    }
+   ],
+   [
+    {
+     "emoji": "🚗",
+     "name": "2 New Corollas",
+     "detail": "2 × $24,620",
+     "price": 49240,
+     "source": "Kelley Blue Book starting price incl. destination"
+    },
+    {
+     "emoji": "🚗",
+     "name": "Average New Vehicle",
+     "detail": "what U.S. buyers paid",
+     "price": 51109,
+     "source": "Kelley Blue Book average transaction price, Oct 2026"
+    }
+   ],
+   [
+    {
+     "emoji": "🏢",
+     "name": "20 Years of Rent",
+     "detail": "240 × $788, same rent",
+     "price": 189120,
+     "source": "Average Valley City 2-bedroom rent, recent listing average (ApartmentFinder / Apartments.com), checked Dec 7, 2026"
+    },
+    {
+     "emoji": "🏠",
+     "name": "Valley City House",
+     "detail": "median sale price",
+     "price": 192000,
+     "source": "TopHap market report for 58072, Aug 2026"
+    }
+   ],
+   [
+    {
+     "emoji": "🚗",
+     "name": "8 New Corollas",
+     "detail": "8 × $24,620",
+     "price": 196960,
+     "source": "Kelley Blue Book starting price incl. destination"
+    },
+    {
+     "emoji": "🏠",
+     "name": "Valley City House",
+     "detail": "median sale price",
+     "price": 192000,
+     "source": "TopHap market report for 58072, Aug 2026"
+    }
+   ],
+   [
+    {
+     "emoji": "🏠",
+     "name": "Valley City House",
+     "detail": "median sale price",
+     "price": 192000,
+     "source": "TopHap market report for 58072, Aug 2026"
+    },
+    {
+     "emoji": "🚗",
+     "name": "4 New Vehicles",
+     "detail": "4 × the average new vehicle",
+     "price": 204436,
+     "source": "Kelley Blue Book average transaction price, Oct 2026"
+    }
+   ]
+  ]
+ }
+]
