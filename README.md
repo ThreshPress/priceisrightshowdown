@@ -16,6 +16,9 @@ Run locally: `HOST_PASSWORD=something node server.js`, then open http://localhos
 - Click a name in the lobby to remove it.
 - If the host tab reloads, it rejoins the same game.
 
+## Between questions
+Reveal, then **Show scores** for the full scoreboard, then the next pair.
+
 ## How scoring works
 - Correct: 100 (200 on the last pair of a round), plus up to 50 for speed, plus a streak bonus from 3 in a row.
 - Double or Nothing: right doubles your points; wrong loses up to 100 (200 on the last pair).

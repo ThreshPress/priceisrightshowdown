@@ -100,7 +100,8 @@ function next(g) {
   if (g.phase === 'lobby') { if (!g.players.size) return; g.phase = 'intro'; }
   else if (g.phase === 'intro') { for (const p of g.players.values()) p.roundRight = 0; return ask(g); }
   else if (g.phase === 'question') return reveal(g);
-  else if (g.phase === 'reveal') { if (isFinalPair(g)) return startDrop(g); g.p++; return ask(g); }
+  else if (g.phase === 'reveal') g.phase = 'scores';
+  else if (g.phase === 'scores') { if (isFinalPair(g)) return startDrop(g); g.p++; return ask(g); }
   else if (g.phase === 'drop') return releaseChips(g);
   else if (g.phase === 'dropshow') g.phase = 'standings';
   else if (g.phase === 'standings') { if (g.r === ROUNDS.length - 1) g.phase = 'final'; else { g.r++; g.p = 0; g.phase = 'intro'; } }
@@ -121,15 +122,14 @@ function hostAction(g, { action, playerId }) {
     if (p) { for (const res of p.streams) { send(res, { phase: 'kicked' }); res.end(); } g.players.delete(playerId); broadcast(g); }
   }
 }
-function join(g, name) {
+function join(g, name, avatar) {
   name = String(name || '').replace(/[^\p{L}\p{N} _.\-!']/gu, '').trim().slice(0, 14);
   if (!name) return { error: 'Type a name first.' };
   if (BLOCKED.test(name.replace(/[ _.\-!']/g, '')) || BLOCKED.test(name)) return { error: 'Pick a school-friendly name.' };
   if (g.players.size >= 60) return { error: 'This game is full.' };
   if ([...g.players.values()].some(p => p.name.toLowerCase() === name.toLowerCase())) return { error: 'That name is taken.' };
-  const used = new Set([...g.players.values()].map(p => p.avatar)), free = AVATARS.filter(a => !used.has(a));
-  const pool = free.length ? free : AVATARS;
-  const p = { id: id().slice(0, 8), token: id(), name, avatar: pool[crypto.randomInt(pool.length)], score: 0, streak: 0, roundRight: 0, choice: null, risk: false, ms: 0, last: null, column: null, chipMult: 1, rankBefore: 0, streams: new Set() };
+  if (!AVATARS.includes(avatar)) avatar = AVATARS[crypto.randomInt(AVATARS.length)];
+  const p = { id: id().slice(0, 8), token: id(), name, avatar, score: 0, streak: 0, roundRight: 0, choice: null, risk: false, ms: 0, last: null, column: null, chipMult: 1, rankBefore: 0, streams: new Set() };
   g.players.set(p.id, p); broadcast(g);
   return { token: p.token };
 }
@@ -159,7 +159,7 @@ const server = http.createServer(async (req, res) => {
         res.writeHead(200, { 'Content-Type': TYPES[f.split('.').pop()] + '; charset=utf-8' });
         return res.end(fs.readFileSync(path.join(__dirname, 'public', f)));
       }
-      if (url.pathname === '/config') return json(res, 200, { needsPassword: !!HOST_PASSWORD });
+      if (url.pathname === '/config') return json(res, 200, { needsPassword: !!HOST_PASSWORD, avatars: AVATARS });
       const g = games.get(q.get('code'));
       if (url.pathname === '/qr.svg' && g) {
         const proto = String(req.headers['x-forwarded-proto'] || 'http').split(',')[0];
@@ -191,7 +191,7 @@ const server = http.createServer(async (req, res) => {
         if (b.key !== g.key) return json(res, 403, { error: 'Not the host.' });
         hostAction(g, b); return json(res, 200, {});
       }
-      if (url.pathname === '/api/join') { const out = join(g, b.name); return json(res, out.error ? 400 : 200, out); }
+      if (url.pathname === '/api/join') { const out = join(g, b.name, b.avatar); return json(res, out.error ? 400 : 200, out); }
       const p = byToken(g, b.token);
       if (!p) return json(res, 403, { error: 'Join again.' });
       if (url.pathname === '/api/answer') {

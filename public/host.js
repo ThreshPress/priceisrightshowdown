@@ -48,6 +48,10 @@ function race(players, limit = 10) {
   }).join('')}</div>`;
 }
 const runRace = () => setTimeout(() => document.querySelectorAll('.runner').forEach(r => (r.style.left = r.dataset.to + '%')), 50);
+function scoreboard(players) {
+  return `<ol class="board ${players.length > 10 ? 'many' : ''} ${players.length > 24 ? 'crowd' : ''}" style="--rows:${Math.ceil(players.length / (players.length > 24 ? 3 : players.length > 10 ? 2 : 1))}">${players.map((p, i) =>
+    `<li class="${i < 3 ? 'top' : ''}"><b>${['🥇', '🥈', '🥉'][i] || i + 1}</b><span>${p.avatar} ${esc(p.name)}${p.streak >= 3 ? ' 🔥' : ''}</span><small>${p.last && p.last.points ? (p.last.points > 0 ? '+' : '') + p.last.points : ''}</small><strong>${p.score}</strong></li>`).join('')}</ol>`;
+}
 function versus(s) {
   return `<div class="versus">${s.items.map((it, i) => {
     const l = 'AB'[i], cls = s.phase === 'reveal' ? (s.winner === l ? 'win' : 'lose') : '';
@@ -98,7 +102,7 @@ function plinko(s) {
 function render() {
   const s = state, key = [s.phase, s.pairNo, s.round].join();
   const fresh = key !== shown; shown = key;
-  const nextLabel = { lobby: 'Start the show ▶', intro: 'First pair ▶', question: 'Reveal now', reveal: s.double ? 'Prize Drop ▶' : 'Next pair ▶', drop: 'DROP THE CHIPS ⬇', dropshow: 'Standings ▶', standings: s.round === s.rounds ? 'Crown the winner 🏆' : 'Next round ▶' }[s.phase];
+  const nextLabel = { lobby: 'Start the show ▶', intro: 'First pair ▶', question: 'Reveal now', reveal: 'Show scores ▶', scores: s.double ? 'Prize Drop ▶' : 'Next pair ▶', drop: 'DROP THE CHIPS ⬇', dropshow: 'Standings ▶', standings: s.round === s.rounds ? 'Crown the winner 🏆' : 'Next round ▶' }[s.phase];
   controls.innerHTML = `${nextLabel ? `<button id="next">${nextLabel}</button>` : ''}
     ${s.phase === 'question' ? `<button class="small" data-a="pause">${s.paused ? 'Resume' : 'Pause'}</button>` : ''}
     ${!['lobby', 'final'].includes(s.phase) ? '<button class="small" data-a="skipround">Skip round</button><button class="small" data-a="end">End game</button>' : ''}
@@ -118,7 +122,8 @@ function render() {
     <h2>${s.count} contestants</h2><div class="chips">${s.players.map(p => `<button class="chip" data-kick="${p.id}" title="Remove">${p.avatar} ${esc(p.name)}</button>`).join('')}</div><p>Click a name to remove it.</p>`;
   if (s.phase === 'intro') html = `<div style="font-size:150px">${s.roundEmoji}</div><div class="marquee"><h1>ROUND ${s.round}<br><span class="gold">${esc(s.roundTitle)}</span></h1></div><h2>${esc(s.roundBlurb)}</h2><p>Join late: ${esc(location.host)} • code ${s.code}</p>`;
   if (s.phase === 'question') html = `${head}<h1>Which costs MORE?</h1>${versus(s)}<div class="timer"><i id="bar"></i></div><h2 id="count">${s.answered} / ${s.count} locked in</h2>`;
-  if (s.phase === 'reveal') html = `${head}${versus(s)}${race(s.players, 5)}`;
+  if (s.phase === 'reveal') html = `${head}${versus(s)}`;
+  if (s.phase === 'scores') html = `${head}<h1>🏆 Scoreboard</h1>${scoreboard(s.players)}`;
   if (s.phase === 'drop' || s.phase === 'dropshow') html = `<h1>💰 PRIZE DROP 💰</h1><h2 id="best">${s.phase === 'drop' ? 'Pick your drop spot on your device!' : 'Watch your chip...'}</h2><canvas id="board" width="1080" height="620"></canvas>${s.phase === 'drop' ? `<h2 id="count">${s.players.filter(p => p.dropped).length} / ${s.count} chips ready</h2>` : ''}`;
   if (s.phase === 'standings') html = `<h1>The race after round ${s.round}</h1>${race(s.players, 12)}`;
   if (s.phase === 'final') {

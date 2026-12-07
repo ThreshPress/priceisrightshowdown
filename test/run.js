@@ -13,7 +13,7 @@ const { spawn } = require('child_process');
     const code = await host.locator('.code').textContent(), students = [];
     for (const name of ['Ava', 'Ben', 'Cal', 'Dee', 'Eli', 'Fay']) {
       const s = await open('/?code=' + code, { width: 390, height: 800 });
-      await s.fill('#name', name); await s.click('#join'); await s.getByText("You're in").waitFor(); students.push(s);
+      await s.fill('#name', name); await s.click('[data-av="🐸"]'); if (name === 'Ava') await s.screenshot({ path: out + '/join.png' }); await s.click('#join'); await s.getByText("You're in").waitFor(); students.push(s);
     }
     await host.getByText('6 contestants').waitFor(); await host.screenshot({ path: out + '/lobby.png' });
     let pairs = 0, drops = 0; const shot = new Set();
@@ -30,8 +30,10 @@ const { spawn } = require('child_process');
           await students[i].locator(`[data-c="${i % 2 ? 'B' : 'A'}"]`).click();
         }
         pairs++;
-        const go = host.getByRole('button', { name: /Next pair|Prize Drop/ }); await go.waitFor();
+        const scores = host.getByRole('button', { name: 'Show scores' }); await scores.waitFor();
         if (!shot.has('reveal')) { await host.waitForTimeout(2500); await snap('reveal', host); }
+        await scores.click(); await host.locator('.board li').nth(5).waitFor(); await snap('scores', host);
+        const go = host.getByRole('button', { name: /Next pair|Prize Drop/ });
         const last = (await go.textContent()).includes('Prize'); await go.click();
         if (last) break;
         await host.getByRole('button', { name: 'Reveal now' }).waitFor();
